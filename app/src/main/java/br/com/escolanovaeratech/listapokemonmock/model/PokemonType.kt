@@ -5,9 +5,9 @@ import br.com.escolanovaeratech.listapokemonmock.R
 
 
 enum class PokemonType(
-    val displayNmae: String,
+    val displayName: String,
     @param:ColorRes val colorRes: Int,
-    @param: ColorRes val headerColerRes: Int,
+    @param:ColorRes val headerColorRes: Int,
     val isLightHeader: Boolean
 ){
     GRAMA ("Grama", R.color.type_grass, R.color.header_grass, true),
