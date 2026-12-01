@@ -3,6 +3,7 @@ package br.com.escolanovaeratech.listapokemonmock
 import android.content.Context
 import android.content.Intent
 import android.os.Bundle
+import android.widget.ImageView
 import android.widget.TextView
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
@@ -21,11 +22,13 @@ class DetailActivity : AppCompatActivity() {
             insets
         }
 
-        val textId = findViewById<TextView>(R.id.textId)
         val id = intent.getIntExtra("pokemonId", 1000)
         val pokemonModel = PokemonMock.findById(id)
-        textId.text = pokemonModel?.name
 
+        findViewById<ImageView>(R.id.backButton)
+            .setOnClickListener {
+                finish()
+            }
     }
     companion object {
         private const val extraPokemonId = "pokemonId"
